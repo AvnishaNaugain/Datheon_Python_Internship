@@ -1,6 +1,6 @@
 # Datheon Python Internship
 
-This repository contains two Python projects completed as part of the Datheon Python Internship.
+This repository contains two projects completed as part of the Datheon Internship, focusing on data analysis, data visualization, and business insights.
 
 ## Projects
 
@@ -18,21 +18,41 @@ Exploratory Data Analysis of retail sales data using Python.
 
 **Tools:** Python, Pandas, Matplotlib, Seaborn, Jupyter Notebook.
 
-### Project 2: Coming Soon
+### Project 2: Executive Sales & Profitability Dashboard
 
-The second internship project will be added here.
+An interactive Power BI dashboard developed to analyze sales performance, profitability, and business trends using the Superstore dataset.
+
+**Key Features:**
+- Star Schema data modeling
+- KPI cards for Total Sales, Total Profit, Total Orders, and Profit Margin
+- Year-over-Year (YoY) Sales Growth analysis
+- Monthly sales trend visualization
+- Category and sub-category performance analysis
+- Product-level sales and profitability matrix
+- Interactive date and region slicers
+
+**Tools:** Power BI, Power Query, DAX.
+
+**Project Files:** Power BI dashboard (`.pbix`) and PDF report.
 
 ## Repository Structure
 
 ```text
 Datheon_Python_Internship/
+│
 ├── Project-1-Superstore-Sales-Analysis/
 │   ├── data/
 │   ├── notebooks/
 │   ├── outputs/
 │   ├── README.md
 │   └── requirements.txt
-├── Project-2-Second-Project/
+│
+├── Project-2-Executive-Sales-Profit-Dashboard/
+│   ├── dashboard/
+│   │   ├── Executive_Sales_Dashboard.pbix
+│   │   └── Executive_Sales_Dashboard.pdf
+│   └── README.md
+│
 └── README.md
 ```
 
